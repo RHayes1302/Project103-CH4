@@ -27,11 +27,36 @@
 		991B84CA2EB66F25007ABEA4 /* Project103 CH4.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Project103 CH4.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		991B84D82EB66F26007ABEA4 /* Project103 CH4Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Project103 CH4Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		991B84E22EB66F26007ABEA4 /* Project103 CH4UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Project103 CH4UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		991B84F92EBADBB9007ABEA4 /* Assisgnment 1.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = "Assisgnment 1.playground"; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		991B85122EBB05C4007ABEA4 /* Exceptions for "Project103 CH4" folder in "Project103 CH4" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				pratice.playground,
+			);
+			target = 991B84C92EB66F25007ABEA4 /* Project103 CH4 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		991B85132EBB05C4007ABEA4 /* Exceptions for "Project103 CH4" folder in "Compile Sources" phase from "Project103 CH4" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 991B84C62EB66F25007ABEA4 /* Sources */;
+			membershipExceptions = (
+				pratice.playground,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		991B84CC2EB66F25007ABEA4 /* Project103 CH4 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				991B85122EBB05C4007ABEA4 /* Exceptions for "Project103 CH4" folder in "Project103 CH4" target */,
+				991B85132EBB05C4007ABEA4 /* Exceptions for "Project103 CH4" folder in "Compile Sources" phase from "Project103 CH4" target */,
+			);
 			path = "Project103 CH4";
 			sourceTree = "<group>";
 		};
@@ -75,6 +100,7 @@
 		991B84C12EB66F25007ABEA4 = {
 			isa = PBXGroup;
 			children = (
+				991B84F92EBADBB9007ABEA4 /* Assisgnment 1.playground */,
 				991B84CC2EB66F25007ABEA4 /* Project103 CH4 */,
 				991B84DB2EB66F26007ABEA4 /* Project103 CH4Tests */,
 				991B84E52EB66F26007ABEA4 /* Project103 CH4UITests */,
