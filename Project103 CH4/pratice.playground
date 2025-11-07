@@ -1,0 +1,83 @@
+import UIKit
+
+// Collections: Array, Set, and Dictionary
+
+//ARRAY
+print("---ARRAY---")
+print("""
+These are the characteristics of an Array
+1. It is ordered
+2. Supportsdupplicated item
+Each item has a pisition (index) \n
+""")
+
+//Defining an empty array
+var emptyArray: [Int] = []
+
+var gradesArray: [Int] = [100, 90, 100]
+var names: [String] = ["Alice", "Bob", "Charlie"]
+
+// Printing the array using interpolation
+print("This is an empty array: \(arrayName)")
+       
+// Print the array of names to verift the order
+print(This is an Array of Integer values:  \(grades Array)")
+      
+// SET
+print(" ---SET---")
+print("""
+These are the characteristics of a Set:
+1. It is unordered collection
+2. items dont have position (index)
+3. Duplicated are not allowed
+""")
+      
+var categories: Set<String>() Empty Set
+var gender: Set<String> = ["Female", "Male"]
+      
+print("This is an empty set: \(categories)")
+print("This is a set of Strings: \(gender)")
+
+      
+      // Comparing arrays and sets
+      var grades1: [Double] = [69.00, 89.99, 57.96]
+      var grades2: Set<Double> = [69.00, 89.99, 57.96]
+      
+      print('This is the grades array: \(grades1) \nThis is the set grades:)")
+
+// Dictionary
+
+print("---DICTIONARY---")
+print("""
+      These are the characteristics:
+1. unordered
+2. Collection of key-value KeyValuePairs
+3. Each key must be unique, but the value can be duplicatedName
+""")
+      
+      // Defining a dictionary->   var dictionaName: [String : Double]= [:]
+      
+      var grades Dictionary: [String : Double] = [:]
+      "Fernanda" : 100'
+      "Ivan" :
+      
+var studentNames = ("Linda", "Ramone", "Wendell", "Linda")
+
+print("\studentNames =[Linda", "Ramone", "Wendell", "Linda"]
+is an Array.")
+      
+var studentNamesAsSet: Set<Int> = ["Linda", "Ramone", "Wendell", "Linda"]
+      
+      
+var bookPrices: [String : Double] = [
+    "Title 1" : 34.50
+    "Title 2" : 45.50
+    "Title 3" : 55.50
+]
+
+print("the book prices are in the dictionary \(bookPrices)")
+    
+var purchaceOrders: [String] = ["title 1", "title 2", "title 3"]
+
+
+print ("The purchase orders are i an array to keep their ordeer:\n \(purchaceOrders)")
